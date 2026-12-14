@@ -1,7 +1,7 @@
 # NovaBite Restaurant
 
 Responsive restaurant ordering website built with HTML, CSS and JavaScript.
-First semester ICT Lab project, Software Engineering, FAST NUCES.
+First semester ICT Lab project, Computer Science, IOBM.
 
 ## Features
 Menu search, category filter and sorting; favourites; cart with quantities; promo code (NOVA10);
