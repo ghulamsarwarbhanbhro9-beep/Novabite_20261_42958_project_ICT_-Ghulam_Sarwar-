@@ -15,3 +15,4 @@ Open `index.html` in a browser.
 ## Deploy
 - Netlify: drag this folder onto https://app.netlify.com/drop
 - GitHub Pages: upload the files to a repository, then Settings > Pages > Deploy from a branch > main > / (root)
+## Developed by Ghulam Sarwar (20261-42958).
