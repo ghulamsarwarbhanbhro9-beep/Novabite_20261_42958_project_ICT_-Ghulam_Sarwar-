@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Food Cart - IoBM Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">IoBM Bites</a>
+        <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="page-title">Your Order Cart</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dish Name</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+        </table>
+
+        <div style="text-align: right;">
+            <h3>Grand Total: Rs. <span id="grand-total">0</span></h3>
+            <br>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 IoBM Bites Restaurant. All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
